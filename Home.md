@@ -5,6 +5,7 @@ Welcome to the swisspycon wiki!
 If you're interested in speaking, please add yourself here:
 
 - Danilo (@dbrgn): Maybe
+- Stephane (@sposs): maybe too
 - ...
 
 If you're interested in helping, please add yourself here:
@@ -12,6 +13,7 @@ If you're interested in helping, please add yourself here:
 - César (@cdesales)
 - Stefano (@sfontana)
 - Danilo (@dbrgn)
+- Stephane (@sposs)
 - ...
 
 If you're interested in attending, please add yourself here:
@@ -19,4 +21,5 @@ If you're interested in attending, please add yourself here:
 - César (@cdesales)
 - Stefano (@sfontana)
 - Danilo (@dbrgn)
+- Stephane (@sposs)
 - ...
