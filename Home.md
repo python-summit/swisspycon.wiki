@@ -14,6 +14,7 @@ If you're interested in helping, please add yourself here:
 - Stefano (@sfontana)
 - Danilo (@dbrgn)
 - Stephane (@sposs)
+- Stefan (sfkeller) as Location co-oganisator
 - ...
 
 If you're interested in attending, please add yourself here:
