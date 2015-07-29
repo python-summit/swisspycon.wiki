@@ -14,7 +14,7 @@ If you're interested in helping, please add yourself here:
 - Stefano (@sfontana)
 - Danilo (@dbrgn)
 - Stephane (@sposs)
-- Stefan (sfkeller) as location co-organisator (HSR Rapperswil)
+- Stefan (@sfkeller) as location co-organisator (HSR Rapperswil)
 - ...
 
 If you're interested in attending, please add yourself here:
