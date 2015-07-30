@@ -6,6 +6,7 @@ If you're interested in speaking, please add yourself here:
 
 - Danilo (@dbrgn): Maybe
 - Stephane (@sposs): maybe too
+- Denis (@href)
 - ...
 
 If you're interested in helping, please add yourself here:
@@ -23,4 +24,5 @@ If you're interested in attending, please add yourself here:
 - Stefano (@sfontana)
 - Danilo (@dbrgn)
 - Stephane (@sposs)
+- Denis (@href)
 - ...
