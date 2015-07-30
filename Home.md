@@ -6,6 +6,7 @@ If you're interested in speaking, please add yourself here:
 
 - Danilo (@dbrgn): Maybe
 - Stephane (@sposs): maybe too
+- Samuele (@chiesax): idem
 - Denis (@href)
 - ...
 
