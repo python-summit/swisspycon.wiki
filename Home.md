@@ -18,6 +18,7 @@ If you're interested in helping, please add yourself here:
 - Stephane (@sposs)
 - Stefan (@sfkeller) as location co-organisator (HSR Rapperswil)
 - Samuele (@chiesax)
+- Marcel (@mluethi, marcel.luethi@rubitopia.ch)
 - ...
 
 If you're interested in attending, please add yourself here:
@@ -28,4 +29,5 @@ If you're interested in attending, please add yourself here:
 - Stephane (@sposs)
 - Samuele (@chiesax)
 - Denis (@href)
+- Marcel (@mluethi, marcel.luethi@rubitopia.ch)
 - ...
