@@ -8,6 +8,7 @@ If you're interested in speaking, please add yourself here:
 - Stephane (@sposs): maybe too
 - Samuele (@chiesax): idem
 - Denis (@href)
+- César (@ccdesales)
 - ...
 
 If you're interested in helping, please add yourself here:
