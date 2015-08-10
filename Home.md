@@ -9,6 +9,7 @@ If you're interested in speaking, please add yourself here:
 - Samuele (@chiesax): idem
 - Denis (@href)
 - César (@ccdesales)
+- Joel (@jakeret)
 - ...
 
 If you're interested in helping, please add yourself here:
@@ -31,4 +32,5 @@ If you're interested in attending, please add yourself here:
 - Samuele (@chiesax)
 - Denis (@href)
 - Marcel (@mluethi, marcel.luethi@rubitopia.ch)
+- Joel (@jakeret)
 - ...
