@@ -36,4 +36,5 @@ If you're interested in attending, please add yourself here:
 - Marcel (@mluethi, marcel.luethi@rubitopia.ch)
 - Joel (@jakeret)
 - Lukas (@lukasmartinelli)
+- Samuel (@melbic)
 - ...
