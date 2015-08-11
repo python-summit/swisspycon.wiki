@@ -10,6 +10,7 @@ If you're interested in speaking, please add yourself here:
 - Denis (@href)
 - César (@ccdesales)
 - Joel (@jakeret)
+- Lukas (@lukasmartinelli): web scraping, AST parsing, running django stacks on Docker/AWS  
 - ...
 
 If you're interested in helping, please add yourself here:
@@ -21,6 +22,7 @@ If you're interested in helping, please add yourself here:
 - Stefan (@sfkeller) as location co-organisator (HSR Rapperswil)
 - Samuele (@chiesax)
 - Marcel (@mluethi, marcel.luethi@rubitopia.ch)
+- Lukas (@lukasmartinelli)
 - ...
 
 If you're interested in attending, please add yourself here:
@@ -33,4 +35,5 @@ If you're interested in attending, please add yourself here:
 - Denis (@href)
 - Marcel (@mluethi, marcel.luethi@rubitopia.ch)
 - Joel (@jakeret)
+- Lukas (@lukasmartinelli)
 - ...
