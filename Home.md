@@ -11,6 +11,7 @@ If you're interested in speaking, please add yourself here:
 - César (@ccdesales)
 - Joel (@jakeret)
 - Lukas (@lukasmartinelli): web scraping, AST parsing, running django stacks on Docker/AWS  
+- Christian (@christiankaiser)
 - ...
 
 If you're interested in helping, please add yourself here:
@@ -23,6 +24,7 @@ If you're interested in helping, please add yourself here:
 - Samuele (@chiesax)
 - Marcel (@mluethi, marcel.luethi@rubitopia.ch)
 - Lukas (@lukasmartinelli)
+- Christian (@christiankaiser)
 - ...
 
 If you're interested in attending, please add yourself here:
