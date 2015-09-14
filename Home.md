@@ -15,6 +15,7 @@ If you're interested in speaking, please add yourself here:
 - David @davidhalter
 - Jonathan ([@garetjax](https://github.com/garetjax))
 - Angelo ([@finalangel](https://github.com/finalangel))
+- [@intellectronica](https://github.com/intellectronica)
 - ...
 
 If you're interested in helping, please add yourself here:
@@ -31,6 +32,7 @@ If you're interested in helping, please add yourself here:
 - David @davidhalter
 - Kim ([@Chive](https://github.com/Chive) / [@AskChive](https://twitter.com/AskChive))
 - Jonathan ([@garetjax](https://github.com/garetjax))
+- [@intellectronica](https://github.com/intellectronica)
 - ...
 
 If you're interested in attending, please add yourself here:
@@ -51,4 +53,5 @@ If you're interested in attending, please add yourself here:
 - Kim ([@Chive](https://github.com/Chive) / [@AskChive](https://twitter.com/AskChive))
 - Jonathan ([@garetjax](https://github.com/garetjax))
 - Angelo ([@finalangel](https://github.com/finalangel))
+- [@intellectronica](https://github.com/intellectronica)
 - ...
