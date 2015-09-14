@@ -27,6 +27,7 @@ If you're interested in helping, please add yourself here:
 - Lukas (@lukasmartinelli)
 - Christian ([@christiankaiser](https://github.com/christiankaiser))
 - David @davidhalter
+- Kim ([@Chive](https://github.com/Chive) / [@AskChive](https://twitter.com/AskChive))
 - ...
 
 If you're interested in attending, please add yourself here:
@@ -44,4 +45,5 @@ If you're interested in attending, please add yourself here:
 - David @davidhalter
 - Julian (@julianwachholz)
 - Marcel (@marceltschoppch)
+- Kim ([@Chive](https://github.com/Chive) / [@AskChive](https://twitter.com/AskChive))
 - ...
