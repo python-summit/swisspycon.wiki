@@ -42,4 +42,5 @@ If you're interested in attending, please add yourself here:
 - Lukas (@lukasmartinelli)
 - Samuel (@melbic)
 - David @davidhalter
+- Julian (@julianwachholz)
 - ...
