@@ -13,7 +13,7 @@ If you're interested in speaking, please add yourself here:
 - Lukas (@lukasmartinelli): web scraping, AST parsing, running django stacks on Docker/AWS  
 - Christian ([@christiankaiser](https://github.com/christiankaiser))
 - David @davidhalter
-- Jonathan (@garetjax)
+- Jonathan ([@garetjax](https://github.com/garetjax))
 - ...
 
 If you're interested in helping, please add yourself here:
@@ -29,7 +29,7 @@ If you're interested in helping, please add yourself here:
 - Christian ([@christiankaiser](https://github.com/christiankaiser))
 - David @davidhalter
 - Kim ([@Chive](https://github.com/Chive) / [@AskChive](https://twitter.com/AskChive))
-- Jonathan (@garetjax)
+- Jonathan ([@garetjax](https://github.com/garetjax))
 - ...
 
 If you're interested in attending, please add yourself here:
@@ -48,5 +48,5 @@ If you're interested in attending, please add yourself here:
 - Julian (@julianwachholz)
 - Marcel (@marceltschoppch)
 - Kim ([@Chive](https://github.com/Chive) / [@AskChive](https://twitter.com/AskChive))
-- Jonathan (@garetjax)
+- Jonathan ([@garetjax](https://github.com/garetjax))
 - ...
