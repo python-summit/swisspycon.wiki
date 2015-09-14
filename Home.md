@@ -43,4 +43,5 @@ If you're interested in attending, please add yourself here:
 - Samuel (@melbic)
 - David @davidhalter
 - Julian (@julianwachholz)
+- Marcel (@marceltschoppch)
 - ...
