@@ -14,6 +14,7 @@ If you're interested in speaking, please add yourself here:
 - Christian ([@christiankaiser](https://github.com/christiankaiser))
 - David @davidhalter
 - Jonathan ([@garetjax](https://github.com/garetjax))
+- Angelo ([@finalangel](https://github.com/finalangel))
 - ...
 
 If you're interested in helping, please add yourself here:
@@ -49,4 +50,5 @@ If you're interested in attending, please add yourself here:
 - Marcel (@marceltschoppch)
 - Kim ([@Chive](https://github.com/Chive) / [@AskChive](https://twitter.com/AskChive))
 - Jonathan ([@garetjax](https://github.com/garetjax))
+- Angelo ([@finalangel](https://github.com/finalangel))
 - ...
