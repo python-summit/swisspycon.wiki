@@ -54,4 +54,5 @@ If you're interested in attending, please add yourself here:
 - Jonathan ([@garetjax](https://github.com/garetjax))
 - Angelo ([@finalangel](https://github.com/finalangel))
 - [@intellectronica](https://github.com/intellectronica)
+- Iwan (@iwangule)
 - ...
