@@ -55,4 +55,5 @@ If you're interested in attending, please add yourself here:
 - Angelo ([@finalangel](https://github.com/finalangel))
 - [@intellectronica](https://github.com/intellectronica)
 - Iwan (@iwangule)
+- Andrea (@amarcacci)
 - ...
