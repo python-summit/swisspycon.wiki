@@ -16,6 +16,7 @@ If you're interested in speaking, please add yourself here:
 - Jonathan ([@garetjax](https://github.com/garetjax))
 - Angelo ([@finalangel](https://github.com/finalangel))
 - [@intellectronica](https://github.com/intellectronica)
+- James ([@JamesGuthrie](https://github.com/JamesGuthrie)): [PEP484](https://www.python.org/dev/peps/pep-0484/) (type hinting in 3.5) and mypy, if there's interest
 - ...
 
 If you're interested in helping, please add yourself here:
@@ -33,6 +34,7 @@ If you're interested in helping, please add yourself here:
 - Kim ([@Chive](https://github.com/Chive) / [@AskChive](https://twitter.com/AskChive))
 - Jonathan ([@garetjax](https://github.com/garetjax))
 - [@intellectronica](https://github.com/intellectronica)
+- James ([@JamesGuthrie](https://github.com/JamesGuthrie))
 - ...
 
 If you're interested in attending, please add yourself here:
@@ -56,4 +58,5 @@ If you're interested in attending, please add yourself here:
 - [@intellectronica](https://github.com/intellectronica)
 - Iwan (@iwangule)
 - Andrea (@amarcacci)
+- James ([@JamesGuthrie](https://github.com/JamesGuthrie))
 - ...
