@@ -35,6 +35,7 @@ If you're interested in helping, please add yourself here:
 - Jonathan ([@garetjax](https://github.com/garetjax))
 - [@intellectronica](https://github.com/intellectronica)
 - James ([@JamesGuthrie](https://github.com/JamesGuthrie))
+- Uche (@umennel)
 - ...
 
 If you're interested in attending, please add yourself here:
@@ -59,4 +60,5 @@ If you're interested in attending, please add yourself here:
 - Iwan (@iwangule)
 - Andrea (@amarcacci)
 - James ([@JamesGuthrie](https://github.com/JamesGuthrie))
+- Uche (@umennel)
 - ...
