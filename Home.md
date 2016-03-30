@@ -63,4 +63,5 @@ If you're interested in attending, please add yourself here:
 - James ([@JamesGuthrie](https://github.com/JamesGuthrie))
 - Uche (@umennel)
 - Ben (@cbenhagen)
+- Timo ([@timofurrer](https://github.com/timofurrer))
 - ...
