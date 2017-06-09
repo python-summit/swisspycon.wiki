@@ -38,6 +38,7 @@ If you're interested in helping, please add yourself here:
 - Uche (@umennel)
 - Ben (@cbenhagen)
 - Timo ([@timofurrer](https://github.com/timofurrer))
+- Oleg [@loleg](https://github.com/loleg))
 - ...
 
 If you're interested in attending, please add yourself here:
